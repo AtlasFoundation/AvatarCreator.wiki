@@ -8,9 +8,16 @@ cd AvatarCreator
 
 # Install dependencies with legacy peer deps flag to ignore React errors
 npm install --legacy-peer-deps
+
+
+### Or just use yarn
+yarn install
+
+
+# Run the project with:
+
 npm run dev
 
-# Or just use yarn
-yarn install
+### Or just use yarn
 yarn run dev
 
